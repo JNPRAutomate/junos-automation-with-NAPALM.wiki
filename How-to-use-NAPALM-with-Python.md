@@ -140,3 +140,4 @@ For more examples, you can look at the python scripts at the [root of the reposi
 - [configure_hostname.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/configure_hostname.py)
 - [configure_bgp.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/configure_bgp.py)
 - [configure_bgp_topology.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/configure_bgp_topology.py)
+- [validator.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/validator.py)
