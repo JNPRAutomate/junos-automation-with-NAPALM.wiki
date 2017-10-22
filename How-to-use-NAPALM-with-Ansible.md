@@ -166,23 +166,27 @@ ex4200_7                   : ok=4    changed=1    unreachable=0    failed=0
 ex4200_8                   : ok=4    changed=1    unreachable=0    failed=0
 localhost                  : ok=1    changed=0    unreachable=0    failed=0
 ```
-The device configuration is stored:
+The device configuration is stored in the [directory backup_from_ansible](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/backup_from_ansible)
 ```
 # ls backup_from_ansible/
 ex4200_12  ex4200_7  ex4200_8
 ```
-The diff between the running configuration and the new configuration is stored: 
+The diff between the running configuration and the new configuration is stored in the [directory diff](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/diff) 
 ```
 # ls diff/
 ex4200_12  ex4200_7  ex4200_8
 ```
-The templates for configuration are rendered:
+The templates for configuration are rendered in the [directory render](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/render)
 ```
 # ls render/
 ex4200_12_bgp.txt  ex4200_12.conf  ex4200_7_bgp.txt  ex4200_7.conf  ex4200_8_bgp.txt  ex4200_8.conf
 ```
-The templates for auditing are rendered:
+The templates for auditing are rendered in the [directory validation](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/validation)
 ```
 # ls validation/
 ex4200_12.yml  ex4200_7.yml  ex4200_8.yml
 ```
+
+
+
+
