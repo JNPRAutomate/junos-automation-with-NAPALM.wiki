@@ -1,12 +1,14 @@
+### Need help with Ansible? 
 For help with Ansible you can refer to [this repo](https://github.com/ksator/ansible-training-for-junos-automation)  
 
+### napalm-ansible source code 
 [Napalm-ansible source code](https://github.com/napalm-automation/napalm-ansible)
 
 ### napalm-ansible installation
 ```
 pip install napalm-ansible
 ```
-### update your ansible configuration file 
+Then you also need to update your ansible configuration file 
 run the command ```napalm-ansible```
 
 edit the ansible configuration file 
