@@ -40,7 +40,8 @@ library = /usr/local/lib/python2.7/dist-packages/napalm_ansible
 
 ### Execute playbooks with ansible-napalm modules
 
-Run a test (the changes wont be applied)
+Run a test (the changes wont be applied) with the playbook [pb.install-conf.yml](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/pb.install-conf.yml)
+
 ```
 # ansible-playbook pb.install-conf.yml --tag configuration --extra-vars commit_changes=False --limit ex4200_12 --diff
 
@@ -125,7 +126,7 @@ ex4200_12                  : ok=2    changed=2    unreachable=0    failed=0
 
 ```
 
-configure and audit the network devices
+Configure and audit the network devices with the playbook [pb.install-conf.yml](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/pb.install-conf.yml)
 ```
 # ansible-playbook pb.install-conf.yml
 
