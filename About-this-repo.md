@@ -1,1 +1,0 @@
-How to automate Junos with NAPALM
