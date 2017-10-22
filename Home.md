@@ -1,6 +1,6 @@
 Welcome to the junos-automation-with-NAPALM wiki!
 
-- [About NAPALM](https://github.com/ksator/junos-automation-with-NAPALM/wiki/About-NAPALM)
+- [What is NAPALM](https://github.com/ksator/junos-automation-with-NAPALM/wiki/About-NAPALM)
 - [NAPALM Documentation](https://github.com/ksator/junos-automation-with-NAPALM/wiki/NAPALM-Documentation)
 - [About this repo](https://github.com/ksator/junos-automation-with-NAPALM/wiki/About-this-repo)
 - [How to use NAPALM](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-NAPALM)
