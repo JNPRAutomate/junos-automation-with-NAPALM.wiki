@@ -4,6 +4,9 @@ For help with Ansible you can refer to [this repo](https://github.com/ksator/ans
 ### napalm-ansible source code 
 [Napalm-ansible source code](https://github.com/napalm-automation/napalm-ansible)
 
+### napalm-ansible doc 
+http://napalm.readthedocs.io/en/latest/tutorials/ansible-napalm.html 
+
 ### napalm-ansible installation
 ```
 pip install napalm-ansible
