@@ -8,7 +8,8 @@ For help with Ansible you can refer to [this repo](https://github.com/ksator/ans
 ```
 pip install napalm-ansible
 ```
-Then you also need to update your [ansible configuration file](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/ansible.cfg)   
+### Update your ansible.cfg file
+You also need to update your [ansible configuration file](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/ansible.cfg)   
 Run this command:  
 ```
 # napalm-ansible
