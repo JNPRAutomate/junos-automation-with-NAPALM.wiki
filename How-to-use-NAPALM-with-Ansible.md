@@ -12,7 +12,9 @@ http://napalm.readthedocs.io/en/latest/tutorials/ansible-napalm.html
 pip install napalm-ansible
 ```
 ### Update your ansible.cfg file
+
 You also need to update your [ansible configuration file](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/ansible.cfg)   
+
 Run this command:  
 ```
 # napalm-ansible
@@ -177,12 +179,15 @@ The diff between the running configuration and the new configuration is stored i
 # ls diff/
 ex4200_12  ex4200_7  ex4200_8
 ```
-The templates for configuration are rendered in the [directory render](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/render)
+[The template for configuration](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/bgp.j2) is rendered in the [directory render](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/render)
 ```
 # ls render/
 ex4200_12_bgp.txt  ex4200_12.conf  ex4200_7_bgp.txt  ex4200_7.conf  ex4200_8_bgp.txt  ex4200_8.conf
 ```
-The templates for auditing are rendered in the [directory validation](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/validation)
+[The template for auditing](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/validate.j2) is rendered in the [directory validation](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/validation)
+
+
+
 ```
 # ls validation/
 ex4200_12.yml  ex4200_7.yml  ex4200_8.yml
