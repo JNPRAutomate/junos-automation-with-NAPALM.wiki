@@ -39,6 +39,8 @@ library = /usr/local/lib/python2.7/dist-packages/napalm_ansible
 ```
 
 ### Execute playbooks with ansible-napalm modules
+
+Run a test (the changes wont be applied)
 ```
 # ansible-playbook pb.install-conf.yml --tag configuration --extra-vars commit_changes=False --limit ex4200_12 --diff
 
@@ -123,6 +125,7 @@ ex4200_12                  : ok=2    changed=2    unreachable=0    failed=0
 
 ```
 
+configure and audit the network devices
 ```
 # ansible-playbook pb.install-conf.yml
 
@@ -163,18 +166,22 @@ ex4200_7                   : ok=4    changed=1    unreachable=0    failed=0
 ex4200_8                   : ok=4    changed=1    unreachable=0    failed=0
 localhost                  : ok=1    changed=0    unreachable=0    failed=0
 ```
+The device configuration is stored:
 ```
 # ls backup_from_ansible/
 ex4200_12  ex4200_7  ex4200_8
 ```
+The diff between the running configuration and the new configuration is stored: 
 ```
 # ls diff/
 ex4200_12  ex4200_7  ex4200_8
 ```
+The templates for configuration are rendered:
 ```
 # ls render/
 ex4200_12_bgp.txt  ex4200_12.conf  ex4200_7_bgp.txt  ex4200_7.conf  ex4200_8_bgp.txt  ex4200_8.conf
 ```
+The templates for auditing are rendered:
 ```
 # ls validation/
 ex4200_12.yml  ex4200_7.yml  ex4200_8.yml
