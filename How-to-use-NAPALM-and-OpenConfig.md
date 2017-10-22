@@ -1,3 +1,7 @@
+### OpenConfig support with NAPALM
+There is some OpenConfig support with NAPALM.  
+https://napalm-yang.readthedocs.io/en/latest/root/supported_models/index.html 
+
 ### Need help with OpenConfig?  
 - For help with OpenConfig you can refer to:  
     - https://github.com/ksator/openconfig-demo-with-juniper-devices
