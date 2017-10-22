@@ -38,3 +38,88 @@ and add this section
 library = /usr/local/lib/python2.7/dist-packages/napalm_ansible
 ```
 
+### Execute playbooks with ansible-napalm modules
+```
+# ansible-playbook pb.install-conf.yml --tag configuration --extra-vars commit_changes=False --limit ex4200_12 --diff
+
+PLAY [configure junos devices with ansible-napalm] **************************************************************************************************************************************************
+
+TASK [Render BGP configuration for junos devices] ***************************************************************************************************************************************************
+--- before
++++ after: /tmp/tmpiy5M05/bgp.j2
+@@ -0,0 +1,59 @@
++interfaces {
++    ge-0/0/0 {
++        unit 0 {
++            description "ex4200-7";
++            family inet {
++                address 192.168.10.0/31;
++            }
++        }
++    }
++    ge-0/0/1 {
++        unit 0 {
++            description "ex4200-8";
++            family inet {
++                address 192.168.10.3/31;
++            }
++        }
++    }
++}
++protocols {
++    bgp {
++        group underlay {
++            import bgp-in;
++            export bgp-out;
++            type external;
++            local-as 204;
++            multipath multiple-as;
++            neighbor 192.168.10.1 {
++                peer-as 209;
++            }
++            neighbor 192.168.10.2 {
++                peer-as 210;
++            }
++        }
++    }
++    lldp {
++        interface "ge-0/0/0";
++        interface "ge-0/0/1";
++    }
++}
++routing-options {
++    router-id 192.179.0.112;
++    forwarding-table {
++        export bgp-ecmp;
++    }
++}
++
++policy-options {
++    policy-statement bgp-ecmp {
++        then {
++            load-balance per-packet;
++        }
++    }
++    policy-statement bgp-in {
++        then accept;
++    }
++    policy-statement bgp-out {
++        then accept;
++    }
++}
+
+changed: [ex4200_12]
+
+TASK [Install rendered Config] **********************************************************************************************************************************************************************
+changed: [ex4200_12]
+
+PLAY [wait for peers to establish connections] ******************************************************************************************************************************************************
+skipping: no hosts matched
+
+PLAY [audit junos devices with ansible-napalm] ******************************************************************************************************************************************************
+
+PLAY RECAP ******************************************************************************************************************************************************************************************
+ex4200_12                  : ok=2    changed=2    unreachable=0    failed=0
+
+```
+
