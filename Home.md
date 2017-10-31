@@ -11,5 +11,7 @@ This repository has Junos automation content with NAPALM.
 - [How to use NAPALM with Ansible](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-NAPALM-with-Ansible)
 - [How to use NAPALM with SaltStack](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-NAPALM-with-SaltStack)
 - [How to use the NAPALM pack for StackStorm](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-the-NAPALM-pack-for-StackStorm)
-- [How to use NAPALM logs](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-NAPALM-logs)
+- [How to use NAPALM logs](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-NAPALM-logs)  
+- [Looking for more Junos automation solutions?](https://github.com/ksator/junos-automation-with-NAPALM/wiki/Looking-for-more-Junos-automation-solutions)
+
 
