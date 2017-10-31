@@ -12,6 +12,7 @@ This repository has Junos automation content with NAPALM.
 - [How to use NAPALM with SaltStack](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-NAPALM-with-SaltStack)
 - [How to use the NAPALM pack for StackStorm](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-the-NAPALM-pack-for-StackStorm)
 - [How to use NAPALM logs](https://github.com/ksator/junos-automation-with-NAPALM/wiki/How-to-use-NAPALM-logs)  
+- [Napalm integration with Netbox](https://github.com/ksator/junos-automation-with-NAPALM/wiki/Napalm-integration-with-Netbox)
 - [Looking for more Junos automation solutions?](https://github.com/ksator/junos-automation-with-NAPALM/wiki/Looking-for-more-Junos-automation-solutions)
 
 
