@@ -1,5 +1,5 @@
 ### Need help with Ansible? 
-For help with Ansible you can refer to [this repo](https://github.com/ksator/ansible-training-for-junos-automation)  
+For help with Ansible you can refer to [this repo](https://github.com/JNPRAutomate/ansible-training-for-junos-automation)  
 
 ### napalm-ansible source code 
 [Napalm-ansible source code](https://github.com/napalm-automation/napalm-ansible)
@@ -13,7 +13,7 @@ pip install napalm-ansible
 ```
 ### Update your ansible.cfg file
 
-You also need to update your [ansible configuration file](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/ansible.cfg)   
+You also need to update your [ansible configuration file](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/ansible.cfg)   
 
 Run this command:  
 ```
@@ -42,7 +42,7 @@ library = /usr/local/lib/python2.7/dist-packages/napalm_ansible
 
 ### Execute playbooks with ansible-napalm modules
 
-Run a test (the changes wont be applied) with the playbook [pb.install-conf.yml](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/pb.install-conf.yml)
+Run a test (the changes wont be applied) with the playbook [pb.install-conf.yml](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/pb.install-conf.yml)
 
 ```
 # ansible-playbook pb.install-conf.yml --tag configuration --extra-vars commit_changes=False --limit ex4200_12 --diff
@@ -128,7 +128,7 @@ ex4200_12                  : ok=2    changed=2    unreachable=0    failed=0
 
 ```
 
-Configure and audit the network devices with the playbook [pb.install-conf.yml](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/pb.install-conf.yml)
+Configure and audit the network devices with the playbook [pb.install-conf.yml](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/pb.install-conf.yml)
 ```
 # ansible-playbook pb.install-conf.yml
 
@@ -169,22 +169,22 @@ ex4200_7                   : ok=4    changed=1    unreachable=0    failed=0
 ex4200_8                   : ok=4    changed=1    unreachable=0    failed=0
 localhost                  : ok=1    changed=0    unreachable=0    failed=0
 ```
-The device configuration is stored in the [directory backup_from_ansible](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/backup_from_ansible)
+The device configuration is stored in the [directory backup_from_ansible](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/tree/master/backup_from_ansible)
 ```
 # ls backup_from_ansible/
 ex4200_12  ex4200_7  ex4200_8
 ```
-The diff between the running configuration and the new configuration is stored in the [directory diff](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/diff) 
+The diff between the running configuration and the new configuration is stored in the [directory diff](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/tree/master/diff) 
 ```
 # ls diff/
 ex4200_12  ex4200_7  ex4200_8
 ```
-[The template for configuration](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/bgp.j2) is rendered in the [directory render](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/render)
+[The template for configuration](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/bgp.j2) is rendered in the [directory render](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/tree/master/render)
 ```
 # ls render/
 ex4200_12_bgp.txt  ex4200_12.conf  ex4200_7_bgp.txt  ex4200_7.conf  ex4200_8_bgp.txt  ex4200_8.conf
 ```
-[The template for auditing](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/validate.j2) is rendered in the [directory validation](https://github.com/ksator/junos-automation-with-NAPALM/tree/master/validation)
+[The template for auditing](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/validate.j2) is rendered in the [directory validation](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/tree/master/validation)
 
 
 

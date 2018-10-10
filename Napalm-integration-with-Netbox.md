@@ -4,5 +4,5 @@ Netbox presentation for network automation at NANOG https://www.youtube.com/watc
 
 There is a NAPALM integration to pull some data from devices for validation purpose https://www.youtube.com/watch?v=ha2kNRiO_Ng  
 
-Netbox automation https://github.com/ksator/netbox_automation 
+Netbox automation https://github.com/JNPRAutomate/netbox_automation 
 

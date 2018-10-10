@@ -1,5 +1,5 @@
 ### Need help with Python? 
-For help with Python programming, you can refer to [this repo](https://github.com/ksator/python-training-for-network-engineers) 
+For help with Python programming, you can refer to [this repo](https://github.com/JNPRAutomate/python-training-for-network-engineers) 
 
 ### NAPALM Installation:  
 ```
@@ -128,16 +128,16 @@ newhostname
 ```
 
 ### More examples
-For more examples, you can look at the python scripts at the [root of the repository](https://github.com/ksator/junos-automation-with-NAPALM). 
-- [junos_get_config.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_config.py)
-- [junos_get_config_topology.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_config_topology.py)
-- [junos_get_bgp_config.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_bgp_config.py)
-- [junos_get_bgp_neighbors.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_bgp_neighbors.py)
-- [junos_get_bgp_neighbors_details.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_bgp_neighbors_details.py)
-- [junos_get_facts.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_facts.py)
-- [junos_get_interfaces.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_interfaces.py)
-- [junos_get_lldp_neighbors.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/junos_get_lldp_neighbors.py)
-- [configure_hostname.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/configure_hostname.py)
-- [configure_bgp.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/configure_bgp.py)
-- [configure_bgp_topology.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/configure_bgp_topology.py)
-- [validator.py](https://github.com/ksator/junos-automation-with-NAPALM/blob/master/validator.py)
+For more examples, you can look at the python scripts at the [root of the repository](https://github.com/JNPRAutomate/junos-automation-with-NAPALM). 
+- [junos_get_config.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_config.py)
+- [junos_get_config_topology.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_config_topology.py)
+- [junos_get_bgp_config.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_bgp_config.py)
+- [junos_get_bgp_neighbors.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_bgp_neighbors.py)
+- [junos_get_bgp_neighbors_details.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_bgp_neighbors_details.py)
+- [junos_get_facts.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_facts.py)
+- [junos_get_interfaces.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_interfaces.py)
+- [junos_get_lldp_neighbors.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/junos_get_lldp_neighbors.py)
+- [configure_hostname.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/configure_hostname.py)
+- [configure_bgp.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/configure_bgp.py)
+- [configure_bgp_topology.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/configure_bgp_topology.py)
+- [validator.py](https://github.com/JNPRAutomate/junos-automation-with-NAPALM/blob/master/validator.py)
