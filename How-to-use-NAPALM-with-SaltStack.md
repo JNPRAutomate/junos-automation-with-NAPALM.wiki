@@ -1,2 +1,2 @@
-- For help with SaltStack you can refer to [this repo](https://github.com/JNPRAutomate/junos-automation-with-saltstack)
+- For help with SaltStack you can refer to [this repo](https://github.com/ksator/junos-automation-with-saltstack)
 - For help with SaltStack and NAPALM you can refer to [this presentation](https://www.nanog.org/sites/default/files/NANOG68%20Network%20Automation%20with%20Salt%20and%20NAPALM%20Mircea%20Ulinic%20Cloudflare%20(1).pdf)
