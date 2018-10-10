@@ -1,5 +1,5 @@
 ### Need help with Python? 
-For help with Python programming, you can refer to [this repo](https://github.com/JNPRAutomate/python-training-for-network-engineers) 
+For help with Python programming, you can refer to [this repo](https://github.com/ksator/python-training-for-network-engineers) 
 
 ### NAPALM Installation:  
 ```
