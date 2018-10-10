@@ -1,5 +1,5 @@
 ### Need help with Ansible? 
-For help with Ansible you can refer to [this repo](https://github.com/JNPRAutomate/ansible-training-for-junos-automation)  
+For help with Ansible you can refer to [this repo](https://github.com/JNPRAutomate/junos-automation-with-ansible)  
 
 ### napalm-ansible source code 
 [Napalm-ansible source code](https://github.com/napalm-automation/napalm-ansible)
